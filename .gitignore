@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 本地输入、图纸和嵌入原图的工程文件
+/out/
+/local/
+/存档/
+/backup/
+*_工程.json
+*_图纸*.png
+*_用量.csv
+/data/custom_palette.csv
+
+# 本机配置、凭据与运行数据
+.env*
+*.pem
+*.key
+*.db*
+*.sqlite*
+*.log
+.claude/
+.codex-attachments/
